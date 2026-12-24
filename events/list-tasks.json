@@ -1,0 +1,1 @@
+{"body":null,"headers":{"X-User-Id":"demo-user"},"httpMethod":"GET","isBase64Encoded":false,"path":"/tasks","pathParameters":null,"queryStringParameters":{"limit":"20","status":"todo"},"requestContext":{}}
